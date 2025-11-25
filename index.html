@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amir Portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">Amir's Portfolio</a>
+        <ul>
+            <li class="active"><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Portfolio</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <section class="home">
+        <div class="home-info">
+            <h1>Hello</h1>
+            <h2>I'm a  <span id="element"></span></h2>
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magnam consequuntur voluptatibus beatae quae aperiam? Repellendus tempore atque dicta repudiandae doloremque numquam magnam unde maxime adipisci sequi, quaerat ipsum dolorum, optio vel fugit.</p>
+
+            <div class="btn-sec">
+                <a href="" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href=""><i class="fa-brands fa-github"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-items">
+                    <img src="img.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+     <script>
+    var typed = new Typed('#element', {
+      strings: ['<i>Web Developer, </i>', '<i>Web Designer</i>,', '<i> and Video Editor</i>'],
+      typeSpeed: 150,
+    });
+  </script>
+</body>
+
+
+<script src="https://kit.fontawesome.com/70cbc67ddc.js" crossorigin="anonymous"></script>
+</html>
